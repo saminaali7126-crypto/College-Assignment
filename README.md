@@ -8,7 +8,7 @@ A simple and user-friendly food delivery website designed to make exploring and 
 
 Click below to visit our FoodieHub website:
 
-https://saminaali7126-crypto.github.io/College-Assignment/
+ https://saminaali7126-crypto.github.io/College-Assignment/
 
 **2. Figma Design**
 
